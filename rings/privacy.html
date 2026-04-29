@@ -23,27 +23,73 @@
             <div class="padding-section project-grid-item large right ">
                 <h1 class="content-heading">Privacy Policy</h1>
                 <div class="content-wrapper project-section">
-                    <p><strong>Effective Date:</strong> March 16, 2025</p>
+                    <p><strong>Effective Date:</strong> April 29, 2026</p>
                     <p>Thank you for using the Rings app (the "Application"). This Privacy Policy applies to the Application for mobile devices created by Yuan Yao (the "Service Provider") as a freemium service. This service is intended for use "AS IS".</p>
 
-                <h2>1. Information Accessed from Health Connect</h2>
-                <p>Subject to user consent, the Application may access and analyze users' health and fitness information via Health Connect. All user data will be securely stored on the device itself, and the Application does not transmit this data off-device nor to any third party. When you delete the Application, all these data will be safely deleted from your device. The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited use requirements.</p>
+                <h2>1. Health Data Accessed via Health Connect</h2>
+                <p>The Application is a fitness companion that uses Google's Health Connect as its source and store of health data. With your explicit permission, the Application <strong>reads</strong> health and fitness data that you (or other apps and devices you have connected) have recorded in Health Connect, and displays it to you in the form of activity rings, summaries, and history. The Application also lets you log workouts manually; when you do, it <strong>writes</strong> those entries to Health Connect on your behalf so they are available to you and to any other apps you have authorized.</p>
 
-                <h2>2. User Data</h2>
-                <p>The Application may require permissions and APIs that access sensitive information. This includes permissions for accessing Health Connect data, which will only be used according to the user's consent and the app's functionality.</p>
+                <p><strong>Health Connect is the system of record, not the Application.</strong> Your health data lives in Health Connect, which is part of the Android operating system and is controlled by you. The Application does not maintain its own separate copy of your health history. If you uninstall the Application, the Application loses all access to your data, but the data itself <strong>remains in Health Connect</strong> under your control — you can continue to access it through Health Connect or any other authorized app, or delete it from Health Connect at any time.</p>
 
-                <h2>3. Information Collection and Use</h2>
-                <p>The Application collects information when you download and use it. This information may include:</p>
+                <p><strong>Health data types read from Health Connect.</strong> Subject to the permissions you grant in Health Connect, the Application reads the following data types:</p>
                 <ul>
-                    <li>The pages of the Application that you visit, the time and date of your visit, and the time spent on those pages.</li>
-                    <li>The time spent on the Application.</li>
-                    <li>The operating system you use on your mobile device.</li>
+                    <li><strong>Steps</strong> — daily step count</li>
+                    <li><strong>Exercise sessions</strong> — workout type, duration, and start/end time</li>
+                    <li><strong>Sleep</strong> — sleep sessions and stages</li>
+                    <li><strong>Speed</strong> — speed samples recorded during activity</li>
+                    <li><strong>Heart rate</strong> — heart rate samples recorded during activity</li>
+                    <li><strong>Heart rate variability</strong> — HRV samples recorded during activity or rest</li>
+                    <li><strong>Distance</strong> — distance traveled during activity</li>
+                    <li><strong>Floors climbed</strong> — elevation gain expressed as floors</li>
+                    <li><strong>Total calories burned</strong> — total calories including basal metabolism</li>
+                    <li><strong>Active calories burned</strong> — calories burned through physical activity</li>
+                </ul>
+
+                <p><strong>Background read access.</strong> The Application also requests Health Connect's <em>read health data in background</em> permission. This permission is used solely so that on-device features such as home-screen widgets, daily summaries, and goal-achievement reminders can reflect your latest activity even when the Application is not open in the foreground. Background access is used only for the same display purposes described above; the Application still does not transmit any data off your device, regardless of whether the read happens in the foreground or in the background. You can revoke background access independently at <em>Settings → Apps → Health Connect → App permissions → Rings</em>.</p>
+
+                <p><strong>Health data types written to Health Connect.</strong> When you manually log a workout in the Application, the Application writes the following data to Health Connect, using only the values you have entered or that follow directly from the workout you logged:</p>
+                <ul>
+                    <li><strong>Exercise session</strong> — workout type, start time, end time, and duration that you specify</li>
+                    <li><strong>Total calories burned</strong> — if provided by you or estimated for the session you logged</li>
+                    <li><strong>Active calories burned</strong> — if provided by you or estimated for the session you logged</li>
+                </ul>
+                <p>The Application only writes data that you have explicitly entered or confirmed for the purpose of logging your own training. The Application does not silently fabricate, infer, or write any data without a clear action by you.</p>
+
+                <p>The exact set of read and write permissions in effect at any given time is the set you have granted in Health Connect. You may grant or deny each permission individually, and you may revoke any of them at any time.</p>
+
+                <p><strong>Purpose of access.</strong> Health Connect data is read solely to display your activity progress (rings, daily and historical summaries, and workout details) inside the Application on your device. Health Connect data is written solely to record the workouts you have asked the Application to log. Health Connect data is <strong>not</strong> used for advertising, profiling, training machine-learning models, or any purpose other than the in-app fitness tracking features you have requested.</p>
+
+                <p><strong>No off-device collection, transmission, sharing, or sale.</strong> The Application does <strong>not</strong> collect, copy, transmit, upload, sell, share, or back up your Health Connect data to any external server, cloud service, analytics provider, advertising network, or other third party. All processing of Health Connect data happens locally on your device. None of the third-party service providers listed in Section 3 receive any health data.</p>
+
+                <p><strong>Retention.</strong> Health Connect data is read on demand to render the current view. The Application may keep a short-lived local cache on your device so the user interface remains responsive; this cache contains only what the Application has just displayed and is removed when you uninstall the Application or revoke Health Connect permissions. The Application does not retain any health data outside of this on-device cache. Workouts you write through the Application are stored in Health Connect, where they are governed by Health Connect's own retention controls and remain under your control.</p>
+
+                <p><strong>Your control over access and data.</strong> You may revoke any of the Application's Health Connect read or write permissions at any time via <em>Settings → Apps → Health Connect → App permissions → Rings</em>, or by uninstalling the Application. Revoking a permission immediately stops the Application from reading or writing the corresponding data type. You may also delete any individual record, or all data, directly from Health Connect — including workouts the Application previously wrote on your behalf.</p>
+
+                <p><strong>Compliance.</strong> The Application's use of data received from, and written to, Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/9888170" target="_blank">Health Connect by Android Permissions policy</a>, including the Limited Use requirements. Health Connect data is not transferred to third parties, not used for advertising, not sold, and not used to determine creditworthiness or for lending purposes.</p>
+
+                <h2>2. Other Permissions Used by the Application</h2>
+                <p>In addition to Health Connect, the Application may request the following device permissions, each used solely for the stated purpose:</p>
+                <ul>
+                    <li><strong>Notifications</strong> — to deliver activity reminders and goal-achievement alerts that you have enabled.</li>
+                    <li><strong>Internet</strong> — to fetch app configuration, deliver crash diagnostics, and process in-app purchases via the providers listed in Section 3. Health Connect data is never sent over the network.</li>
+                    <li><strong>Billing</strong> — to enable Google Play in-app purchases for premium features. Purchases are handled by Google Play; the Application does not receive your payment card details.</li>
+                    <li><strong>Advertising ID (AD_ID)</strong> — the Application accesses the device Advertising ID solely so that Google Analytics for Firebase can collect aggregated, non-personalized analytics about how the Application is used. The Advertising ID is <strong>not</strong> linked to your Health Connect data, is <strong>not</strong> used to serve advertisements inside the Application, and is <strong>not</strong> shared with advertising networks. You can reset or delete your Advertising ID at any time from your device's <em>Settings → Privacy → Ads</em>.</li>
+                </ul>
+                <p>The Application does not request access to your precise location, contacts, microphone, camera, or SMS.</p>
+
+                <h2>3. Non-Health Information Collected by the Application</h2>
+                <p>Separate from Health Connect data, the Application collects limited non-health information to operate, secure, and improve the service. This information may include:</p>
+                <ul>
+                    <li>App usage events (screens visited, time and date of visit, session length), in aggregated and anonymized form.</li>
+                    <li>Crash diagnostics and error logs.</li>
+                    <li>Device operating system version and app version.</li>
+                    <li>Anonymous identifiers used by the in-app purchase provider to associate your purchases with your installation of the Application.</li>
                 </ul>
                 <p>The Application does not gather precise information about the location of your mobile device.</p>
-                
-                <p>For a better experience, the Service Provider may require you to provide certain personally identifiable information. This information will be retained and used as described in this Privacy Policy.</p>
-                
-                <p>Only aggregated, anonymized data about app usage is periodically transmitted to external services to aid the Service Provider in improving the Application. None of the users' health-related data are collected in this process. Below are the links to the Privacy Policies of the third-party service providers used by the Application:</p>
+
+                <p><strong>No health data is included in this telemetry.</strong> The Application is engineered so that data read from, or written to, Health Connect is never forwarded to any of the analytics, crash reporting, or in-app purchase providers listed below.</p>
+
+                <p>The non-health information described above is processed by the following third-party service providers:</p>
                 <ul>
                     <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a></li>
                     <li><a href="https://firebase.google.com/policies/analytics" target="_blank">Google Analytics for Firebase</a></li>
@@ -60,7 +106,7 @@
                 </ul>
 
                 <h2>5. Opt-Out Rights</h2>
-                <p>You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes available on your mobile device or through the mobile application marketplace or network.</p>
+                <p>You can stop the Application from accessing Health Connect at any time by revoking its read and/or write permissions in <em>Settings → Apps → Health Connect → App permissions → Rings</em>, or by uninstalling the Application using the standard uninstall process available on your mobile device or through the mobile application marketplace. Uninstalling the Application removes the Application's access to your data; your records in Health Connect are not affected by uninstall and remain under your control through Health Connect itself.</p>
 
                 <h2>6. Data Retention Policy</h2>
                 <p>The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at <a href="mailto:info@rice-studio.com">info@rice-studio.com</a>, and they will respond in a reasonable time.</p>
@@ -75,7 +121,7 @@
                 <h2>9. Changes</h2>
                 <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p>
 
-                <p>This privacy policy is effective as of March 25, 2024.</p>
+                <p>This privacy policy is effective as of April 29, 2026.</p>
 
                 <h2>10. Your Consent</h2>
                 <p>By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy, now and as amended by us.</p>
